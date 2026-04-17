@@ -1,0 +1,12 @@
+com\mycompany\deliverysystem\Cliente.class
+com\mycompany\deliverysystem\DeliverySystem.class
+com\mycompany\deliverysystem\Main.class
+com\mycompany\deliverysystem\Pedido.class
+com\mycompany\deliverysystem\CupomDescontoEntrega.class
+com\mycompany\deliverysystem\FormaDescontoPorTaxaTipoCliente.class
+com\mycompany\deliverysystem\FormaDescontoValorPedido.class
+com\mycompany\deliverysystem\FormaDescontoTaxaPorBairro.class
+com\mycompany\deliverysystem\FormaDescontoTipoItem.class
+com\mycompany\deliverysystem\Item.class
+com\mycompany\deliverysystem\CalculadoraDeDescontoService.class
+com\mycompany\deliverysystem\IFormaDescontoTaxaEntrega.class
